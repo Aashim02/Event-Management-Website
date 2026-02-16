@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tech Event 2026 | Schedule</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <nav>
+        <h2>Tech Event 2026</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a class="active" href="schedule.html">Schedule</a></li>
+          <li><a href="speakers.html">Speakers</a></li>
+          <li><a href="register.html">Register</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button class="theme-toggle" type="button">Light Mode</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h1 class="section-title">Event Schedule</h1>
+      <div class="tabs">
+        <button data-day="day1" onclick="showDay('day1')">Day 1</button>
+        <button data-day="day2" onclick="showDay('day2')">Day 2</button>
+      </div>
+
+      <div id="day1" class="schedule-panel">
+        <p>9:00 AM - Opening Ceremony</p>
+        <p>10:00 AM - AI Workshop</p>
+        <p>1:00 PM - Networking Lunch</p>
+        <p>3:00 PM - Industry Panel</p>
+      </div>
+
+      <div id="day2" class="schedule-panel" style="display:none;">
+        <p>9:00 AM - Hackathon Start</p>
+        <p>12:00 PM - Mentor Sessions</p>
+        <p>4:00 PM - Project Demos</p>
+        <p>5:00 PM - Closing Ceremony</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© 2026 Tech Event. All rights reserved.</div>
+  </footer>
+</body>
+</html>
